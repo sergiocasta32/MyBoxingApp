@@ -20,7 +20,10 @@ android {
     // Paquete del código. El applicationId, que identifica la app instalada, es independiente.
     namespace = "com.sergio.myboxingapp"
     compileSdk {
-        version = release(37)
+        // 37.2: las últimas versiones de Compose exigen compilar contra 37.1 o superior.
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
