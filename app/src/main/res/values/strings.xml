@@ -29,13 +29,11 @@
     <string name="home_undo">Deshacer</string>
     <string name="home_this_week">Esta semana</string>
     <string name="last_seven_days">Últimos 7 días</string>
-    <string name="home_weekly_goal">Objetivo semanal: %1$d/%2$d días</string>
     <string name="home_weekly_goal_reached">¡Objetivo de la semana cumplido! 🎯</string>
     <string name="stats_history">Historial</string>
     <string name="stats_no_sessions">Todavía no hay sesiones</string>
     <string name="stats_previous_month">Mes anterior</string>
     <string name="stats_next_month">Mes siguiente</string>
-    <string name="stats_session_detail">%1$d golpes · %2$d min</string>
     <string name="stat_current_streak">Racha actual</string>
     <string name="stat_best_streak">Mejor racha</string>
     <string name="stat_completed_sessions">Sesiones completadas</string>
@@ -48,21 +46,49 @@
     <string name="settings_timer_title">Timer</string>
     <string name="settings_bell">Campana al empezar y terminar cada round</string>
     <string name="settings_weekly_goal_title">Objetivo semanal</string>
-    <string name="settings_weekly_goal_value">%1$d días por semana</string>
     <string name="settings_history_title">Historial</string>
     <string name="settings_history_description">Guarda tus sesiones en un archivo CSV para no perderlas al cambiar de móvil, o recupéralas desde uno.</string>
     <string name="settings_export">Exportar historial</string>
     <string name="settings_import">Importar historial</string>
-    <string name="settings_export_done">Historial exportado: %1$d sesiones</string>
     <string name="settings_import_done">Sesiones importadas: %1$d</string>
     <string name="settings_transfer_failed">No se ha podido leer o escribir el archivo</string>
     <string name="tab_home">Inicio</string>
     <string name="tab_stats">Estadísticas</string>
     <string name="tab_settings">Ajustes</string>
     <string name="widget_today">🥊 Hoy toca</string>
-    <string name="widget_streak">🔥 Racha: %1$d días</string>
-    <string name="widget_trained_today">✅ Hecho hoy · 🔥 %1$d días</string>
     <string name="widget_description">La combo del día y tu racha</string>
+
+    <!-- Plurales: con 1 dice "día", con el resto "días". -->
+    <plurals name="home_weekly_goal">
+        <item quantity="one">Objetivo semanal: %1$d/%2$d día</item>
+        <item quantity="many">Objetivo semanal: %1$d/%2$d días</item>
+        <item quantity="other">Objetivo semanal: %1$d/%2$d días</item>
+    </plurals>
+    <plurals name="stats_session_detail">
+        <item quantity="one">%1$d golpe · %2$d min</item>
+        <item quantity="many">%1$d golpes · %2$d min</item>
+        <item quantity="other">%1$d golpes · %2$d min</item>
+    </plurals>
+    <plurals name="settings_weekly_goal_value">
+        <item quantity="one">%1$d día por semana</item>
+        <item quantity="many">%1$d días por semana</item>
+        <item quantity="other">%1$d días por semana</item>
+    </plurals>
+    <plurals name="settings_export_done">
+        <item quantity="one">Historial exportado: %1$d sesión</item>
+        <item quantity="many">Historial exportado: %1$d sesiones</item>
+        <item quantity="other">Historial exportado: %1$d sesiones</item>
+    </plurals>
+    <plurals name="widget_streak">
+        <item quantity="one">🔥 Racha: %1$d día</item>
+        <item quantity="many">🔥 Racha: %1$d días</item>
+        <item quantity="other">🔥 Racha: %1$d días</item>
+    </plurals>
+    <plurals name="widget_trained_today">
+        <item quantity="one">✅ Hecho hoy · 🔥 %1$d día</item>
+        <item quantity="many">✅ Hecho hoy · 🔥 %1$d días</item>
+        <item quantity="other">✅ Hecho hoy · 🔥 %1$d días</item>
+    </plurals>
 
     <!-- De lunes a domingo. -->
     <string-array name="weekday_initials">

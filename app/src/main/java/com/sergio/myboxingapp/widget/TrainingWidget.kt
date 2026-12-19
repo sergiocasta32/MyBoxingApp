@@ -59,9 +59,9 @@ class TrainingWidget : GlanceAppWidget() {
             todayLabel = context.getString(R.string.widget_today),
             headline = daily.combo?.notation ?: daily.day.message.orEmpty(),
             streakLine = if (trainedToday) {
-                context.getString(R.string.widget_trained_today, streak)
+                context.resources.getQuantityString(R.plurals.widget_trained_today, streak, streak)
             } else {
-                context.getString(R.string.widget_streak, streak)
+                context.resources.getQuantityString(R.plurals.widget_streak, streak, streak)
             },
         )
     }

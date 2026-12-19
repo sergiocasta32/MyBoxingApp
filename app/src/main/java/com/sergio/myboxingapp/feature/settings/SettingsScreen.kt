@@ -24,6 +24,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -122,7 +123,7 @@ private fun WeeklyGoalCard(goal: Int, onChange: (Int) -> Unit) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             OutlinedButton(onClick = { onChange(-1) }, enabled = goal > UserSettings.WEEKLY_GOAL_RANGE.first) { Text("−") }
             Text(
-                text = stringResource(R.string.settings_weekly_goal_value, goal),
+                text = pluralStringResource(R.plurals.settings_weekly_goal_value, goal, goal),
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier.weight(1f),
@@ -148,7 +149,7 @@ private fun HistoryCard(result: TransferResult?, onExport: () -> Unit, onImport:
 
 @Composable
 private fun transferMessage(result: TransferResult): String = when (result) {
-    is TransferResult.Exported -> stringResource(R.string.settings_export_done, result.count)
+    is TransferResult.Exported -> pluralStringResource(R.plurals.settings_export_done, result.count, result.count)
     is TransferResult.Imported -> stringResource(R.string.settings_import_done, result.count)
     TransferResult.Failed -> stringResource(R.string.settings_transfer_failed)
 }
