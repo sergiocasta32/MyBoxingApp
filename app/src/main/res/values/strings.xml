@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">MyBoxingApp</string>
+
+    <string name="reminder_channel_name">Recordatorio diario</string>
+    <string name="reminder_text">🥊 Hoy toca %1$s. ¡A darle!</string>
+    <string name="timer_channel_name">Sesión en curso</string>
+    <string name="timer_notification_round">Round %1$d/%2$d · %3$s</string>
+    <string name="timer_notification_paused">En pausa</string>
+    <string name="timer_notification_running">Sesión en curso</string>
+    <string name="timer_round">Round %1$d/%2$d</string>
+    <string name="timer_sound_off">Desactivar sonido de campana</string>
+    <string name="timer_sound_on">Activar sonido de campana</string>
+    <string name="timer_total">Total: %1$s</string>
+    <string name="timer_pause">Pausa</string>
+    <string name="timer_resume">Reanudar</string>
+    <string name="timer_end_session">Terminar sesión</string>
+    <string name="timer_skip_phase">Saltar fase</string>
+    <string name="video_slow_motion">Cámara lenta</string>
+    <string name="video_repeat_move">Repetir golpe</string>
+    <string name="video_fullscreen">Pantalla completa</string>
+    <string name="video_exit_fullscreen">Salir de pantalla completa</string>
+    <string name="video_play">Reproducir</string>
+    <string name="move_pill">%1$s · %2$s</string>
+    <string name="home_combo_of_the_day">Combo del día</string>
+    <string name="home_activity_bullet">• %1$s</string>
+    <string name="home_quote">“%1$s”</string>
+    <string name="home_start_session">Empezar sesión</string>
+    <string name="home_skip_combo">Saltar combo</string>
+    <string name="home_undo">Deshacer</string>
+    <string name="home_this_week">Esta semana</string>
+    <string name="last_seven_days">Últimos 7 días</string>
+    <string name="home_weekly_goal">Objetivo semanal: %1$d/%2$d días</string>
+    <string name="home_weekly_goal_reached">¡Objetivo de la semana cumplido! 🎯</string>
+    <string name="stats_history">Historial</string>
+    <string name="stats_no_sessions">Todavía no hay sesiones</string>
+    <string name="stats_previous_month">Mes anterior</string>
+    <string name="stats_next_month">Mes siguiente</string>
+    <string name="stats_session_detail">%1$d golpes · %2$d min</string>
+    <string name="stat_current_streak">Racha actual</string>
+    <string name="stat_best_streak">Mejor racha</string>
+    <string name="stat_completed_sessions">Sesiones completadas</string>
+    <string name="stat_total_punches">Golpes acumulados</string>
+    <string name="dialog_accept">Aceptar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="settings_reminder_title">Recordatorio diario</string>
+    <string name="settings_reminder_enabled">Avisarme cada día</string>
+    <string name="settings_reminder_time">Hora del aviso</string>
+    <string name="settings_timer_title">Timer</string>
+    <string name="settings_bell">Campana al empezar y terminar cada round</string>
+    <string name="settings_weekly_goal_title">Objetivo semanal</string>
+    <string name="settings_weekly_goal_value">%1$d días por semana</string>
+    <string name="settings_history_title">Historial</string>
+    <string name="settings_history_description">Guarda tus sesiones en un archivo CSV para no perderlas al cambiar de móvil, o recupéralas desde uno.</string>
+    <string name="settings_export">Exportar historial</string>
+    <string name="settings_import">Importar historial</string>
+    <string name="settings_export_done">Historial exportado: %1$d sesiones</string>
+    <string name="settings_import_done">Sesiones importadas: %1$d</string>
+    <string name="settings_transfer_failed">No se ha podido leer o escribir el archivo</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_stats">Estadísticas</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="widget_today">🥊 Hoy toca</string>
+    <string name="widget_streak">🔥 Racha: %1$d días</string>
+    <string name="widget_trained_today">✅ Hecho hoy · 🔥 %1$d días</string>
+    <string name="widget_description">La combo del día y tu racha</string>
+
+    <!-- De lunes a domingo. -->
+    <string-array name="weekday_initials">
+        <item>L</item>
+        <item>M</item>
+        <item>X</item>
+        <item>J</item>
+        <item>V</item>
+        <item>S</item>
+        <item>D</item>
+    </string-array>
+</resources>

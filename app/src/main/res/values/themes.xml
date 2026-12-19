@@ -1,0 +1,6 @@
+<resources>
+    <!-- Tema de la ventana: solo el fondo mientras arranca. Los colores de la app viven en Compose (ui/theme). -->
+    <style name="Theme.MyBoxingApp" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+    </style>
+</resources>
