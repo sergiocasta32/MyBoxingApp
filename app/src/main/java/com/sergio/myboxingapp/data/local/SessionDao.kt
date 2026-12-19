@@ -35,4 +35,7 @@ interface SessionDao {
         """,
     )
     suspend fun deleteLatestCompletedOn(date: String): Int
+
+    @Query("DELETE FROM sessions WHERE id = :id")
+    suspend fun deleteById(id: Long)
 }

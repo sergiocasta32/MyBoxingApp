@@ -3,6 +3,7 @@ package com.sergio.myboxingapp.feature.stats
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.sergio.myboxingapp.data.SessionRepository
+import com.sergio.myboxingapp.domain.Session
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -10,6 +11,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
 import java.time.Clock
 import java.time.LocalDate
 import java.time.YearMonth
@@ -17,7 +19,7 @@ import javax.inject.Inject
 
 @HiltViewModel
 class StatsViewModel @Inject constructor(
-    sessionRepository: SessionRepository,
+    private val sessionRepository: SessionRepository,
     private val clock: Clock,
 ) : ViewModel() {
 
@@ -37,5 +39,13 @@ class StatsViewModel @Inject constructor(
 
     fun nextMonth() = selectedMonth.update { month ->
         if (month < YearMonth.now(clock)) month.plusMonths(1) else month
+    }
+
+    fun deleteSession(session: Session) {
+        viewModelScope.launch { sessionRepository.delete(session) }
+    }
+
+    fun restoreSession(session: Session) {
+        viewModelScope.launch { sessionRepository.restore(session) }
     }
 }

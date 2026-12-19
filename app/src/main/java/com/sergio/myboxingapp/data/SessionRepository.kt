@@ -25,6 +25,19 @@ class SessionRepository @Inject constructor(private val dao: SessionDao) {
     /** Botón deshacer: quita la última sesión completada de ese día. */
     suspend fun undoLastCompleted(date: LocalDate): Boolean = dao.deleteLatestCompletedOn(date.toString()) > 0
 
+    /** Borrar una sesión del historial (se puede deshacer con [restore]). */
+    suspend fun delete(session: Session) {
+        dao.deleteById(session.id)
+    }
+
+    /**
+     * Deshace un borrado: vuelve a guardar la sesión. Con id nuevo (0 = que Room lo genere): así la
+     * lista la trata como una fila nueva y no reutiliza el estado "deslizada" de la que se borró.
+     */
+    suspend fun restore(session: Session) {
+        dao.insert(session.copy(id = 0).toEntity())
+    }
+
     /** ¿Hay alguna sesión completada ese día? (el recordatorio no avisa si ya entrenaste). */
     suspend fun hasCompletedOn(date: LocalDate): Boolean = dao.hasCompletedOn(date.toString())
 

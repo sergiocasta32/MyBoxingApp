@@ -31,6 +31,9 @@
     <string name="last_seven_days">Últimos 7 días</string>
     <string name="home_weekly_goal_reached">¡Objetivo de la semana cumplido! 🎯</string>
     <string name="stats_history">Historial</string>
+    <string name="stats_history_hint">Desliza una sesión hacia la izquierda para borrarla</string>
+    <string name="stats_session_deleted">Sesión borrada</string>
+    <string name="stats_delete_session">Borrar sesión</string>
     <string name="stats_no_sessions">Todavía no hay sesiones</string>
     <string name="stats_previous_month">Mes anterior</string>
     <string name="stats_next_month">Mes siguiente</string>
